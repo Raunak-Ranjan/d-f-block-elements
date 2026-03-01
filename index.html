@@ -1,0 +1,508 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>d & f Block Elements - NEET High Yield Infographic</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <style>
+        body {
+            font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+            background-color: #f8fafc;
+            color: #0f172a;
+        }
+        .chart-container {
+            position: relative;
+            width: 100%;
+            max-width: 800px;
+            margin-left: auto;
+            margin-right: auto;
+            height: 350px;
+            max-height: 400px;
+        }
+        @media (max-width: 640px) {
+            .chart-container {
+                height: 250px;
+            }
+        }
+        .glass-card {
+            background: #ffffff;
+            border-radius: 12px;
+            box-shadow: 0 10px 25px -5px rgba(0, 0, 0, 0.1), 0 8px 10px -6px rgba(0, 0, 0, 0.1);
+            border-top: 4px solid #db2777;
+        }
+        .glass-card-blue {
+            border-top-color: #2563eb;
+        }
+        .glass-card-cyan {
+            border-top-color: #06b6d4;
+        }
+        .glass-card-yellow {
+            border-top-color: #eab308;
+        }
+        .ai-pulse {
+            animation: pulse 2s infinite;
+        }
+        @keyframes pulse {
+            0% { transform: scale(1); box-shadow: 0 0 0 0 rgba(20, 184, 166, 0.4); }
+            70% { transform: scale(1.05); box-shadow: 0 0 0 10px rgba(20, 184, 166, 0); }
+            100% { transform: scale(1); box-shadow: 0 0 0 0 rgba(20, 184, 166, 0); }
+        }
+        .loading-spinner {
+            border: 3px solid #f3f3f3;
+            border-top: 3px solid #06b6d4;
+            border-radius: 50%;
+            width: 20px;
+            height: 20px;
+            animation: spin 1s linear infinite;
+        }
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body class="antialiased scroll-smooth">
+
+<!-- Chosen Palette: Energetic & Playful (Indigo #1e1b4b, Vivid Blue #2563eb, Magenta #db2777, Cyan #06b6d4, Golden Yellow #eab308, Light Gray #f8fafc) -->
+<!-- Application Structure Plan: A single-page scrolling infographic designed for visual impact and memory retention. It uses a top-down narrative, starting with core definitions and traps, moving into data-driven trends (atomic radii and melting points via Chart.js), breaking down complex compound syntheses into CSS-based visual flowcharts, and concluding with a comparative analysis of the f-block. Logic has been expanded with Gemini API integrations to allow for active doubt-solving and dynamic quiz generation. -->
+<!-- Visualization & Content Choices: Section 1 (Overview): Goal: Inform -> Concept Cards (HTML/CSS) -> Interaction: Hover effects + AI Explainer buttons. Section 2 (Trends): Goal: Change/Compare -> Line/Bar Charts (Chart.js) -> Interaction: Tooltips + AI Mnemonic generator. Section 5 (AI Revision Hub): Goal: Interactive Learning -> LLM Query Interface -> Interaction: Dynamic Content generation for quizzes and doubt-solving. -->
+<!-- CONFIRMATION: NO SVG graphics used. NO Mermaid JS used. -->
+
+<nav class="sticky top-0 z-50 bg-[#1e1b4b] text-white shadow-lg border-b-4 border-[#eab308]">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+        <div class="flex items-center justify-between h-16">
+            <div class="flex-shrink-0 font-bold text-xl tracking-wider text-[#06b6d4]">
+                NEET CHEM INFOGRAPHIC
+            </div>
+            <div class="hidden md:block">
+                <div class="ml-10 flex items-baseline space-x-4 font-semibold text-sm">
+                    <a href="#overview" class="hover:text-[#eab308] px-3 py-2 rounded-md transition-colors">1. Overview</a>
+                    <a href="#trends" class="hover:text-[#eab308] px-3 py-2 rounded-md transition-colors">2. Trends</a>
+                    <a href="#properties" class="hover:text-[#eab308] px-3 py-2 rounded-md transition-colors">3. Properties</a>
+                    <a href="#ai-hub" class="hover:text-[#eab308] px-3 py-2 rounded-md transition-colors text-cyan-400 font-bold underline">✨ AI HUB</a>
+                    <a href="#compounds" class="hover:text-[#eab308] px-3 py-2 rounded-md transition-colors">4. Compounds</a>
+                    <a href="#fblock" class="hover:text-[#eab308] px-3 py-2 rounded-md transition-colors">5. f-Block</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</nav>
+
+<div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-10">
+    
+    <header class="text-center mb-16">
+        <h1 class="text-4xl md:text-6xl font-extrabold text-[#1e1b4b] mb-4 tracking-tight">d & f Block Elements</h1>
+        <p class="text-xl md:text-2xl text-[#db2777] font-semibold mb-6">High-Yield NEET Revision & AI Tutor</p>
+        <div class="w-24 h-1 bg-[#2563eb] mx-auto rounded-full"></div>
+    </header>
+
+    <section id="overview" class="mb-20 scroll-mt-24">
+        <div class="flex flex-col md:flex-row justify-between items-end mb-6">
+            <div>
+                <h2 class="text-3xl font-bold text-[#1e1b4b] border-b-2 border-[#eab308] inline-block pb-2 mb-2">1. The Transition Logic</h2>
+                <p class="text-lg text-slate-700">Foundational rules and configuration exceptions.</p>
+            </div>
+            <button onclick="askGemini('Explain the difference between d-block and transition elements with examples including Zn and Sc.')" class="mt-4 md:mt-0 px-4 py-2 bg-indigo-100 text-indigo-800 rounded-full text-sm font-bold border border-indigo-200 hover:bg-indigo-200 transition-all flex items-center gap-2">
+                Explain Concept ✨
+            </button>
+        </div>
+        
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+            <div class="glass-card glass-card-blue p-6 transition transform hover:-translate-y-1">
+                <div class="text-4xl mb-4">&#128214;</div>
+                <h3 class="text-xl font-bold text-[#2563eb] mb-2">Definition</h3>
+                <p class="text-slate-600 font-medium">Elements having <strong>partially filled d-orbitals</strong> in their ground state OR in any of their common oxidation states.</p>
+                <div class="mt-4 bg-[#f8fafc] p-3 rounded-lg border border-slate-200 font-mono text-sm text-center text-[#1e1b4b]">
+                    Gen Config: (n-1)d¹⁻¹⁰ ns⁰⁻²
+                </div>
+            </div>
+            
+            <div class="glass-card p-6 transition transform hover:-translate-y-1 bg-rose-50 border-t-4 border-[#db2777]">
+                <div class="text-4xl mb-4 text-[#db2777] font-bold">&#9888;&#65039;</div>
+                <h3 class="text-xl font-bold text-[#db2777] mb-2">The Group 12 Trap</h3>
+                <p class="text-slate-700 font-semibold text-lg mb-2">Zn, Cd, Hg</p>
+                <p class="text-slate-600 text-sm">Have full d¹⁰ configuration in ground & ionic states. They are <strong>d-block</strong> elements but <strong>NOT transition</strong> elements.</p>
+            </div>
+
+            <div class="glass-card glass-card-cyan p-6 transition transform hover:-translate-y-1">
+                <h3 class="text-xl font-bold text-[#06b6d4] mb-2 flex justify-between items-center">
+                    Exceptions 
+                    <button onclick="askGemini('Explain the stability of half-filled and full-filled d-orbitals in Cr and Cu.')" class="text-xs bg-cyan-100 text-cyan-800 px-2 py-1 rounded">Why? ✨</button>
+                </h3>
+                <ul class="space-y-3 mt-4 text-slate-700 text-sm">
+                    <li class="bg-cyan-50 p-2 rounded flex justify-between">
+                        <strong>Cr (24)</strong> <span>[Ar] 3d⁵ 4s¹</span>
+                    </li>
+                    <li class="bg-cyan-50 p-2 rounded flex justify-between">
+                        <strong>Cu (29)</strong> <span>[Ar] 3d¹⁰ 4s¹</span>
+                    </li>
+                    <li class="bg-cyan-50 p-2 rounded flex justify-between">
+                        <strong>Pd (46)</strong> <span>[Kr] 4d¹⁰ 5s⁰</span>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </section>
+
+    <section id="trends" class="mb-20 scroll-mt-24">
+        <div class="flex flex-col md:flex-row justify-between items-end mb-6">
+            <div>
+                <h2 class="text-3xl font-bold text-[#1e1b4b] border-b-2 border-[#eab308] inline-block pb-2 mb-2">2. Periodic Trends (3d Series)</h2>
+                <p class="text-lg text-slate-700">Visualizing structural plateaus and abnormal drops.</p>
+            </div>
+            <button onclick="askGemini('Create a mnemonic for the 3d series elements and their relative melting point order.')" class="mt-4 md:mt-0 px-4 py-2 bg-amber-100 text-amber-800 rounded-full text-sm font-bold border border-amber-200 hover:bg-amber-200 transition-all flex items-center gap-2">
+                Generate Mnemonic ✨
+            </button>
+        </div>
+        
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-10">
+            <div class="glass-card p-6 bg-white border border-slate-200">
+                <h3 class="text-xl font-bold text-[#1e1b4b] mb-2 text-center">Atomic Radii Trend</h3>
+                <div class="chart-container">
+                    <canvas id="radiiChart"></canvas>
+                </div>
+            </div>
+
+            <div class="glass-card glass-card-yellow p-6 bg-white border border-slate-200">
+                <h3 class="text-xl font-bold text-[#1e1b4b] mb-2 text-center">Melting Point Trend</h3>
+                <div class="chart-container">
+                    <canvas id="mpChart"></canvas>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ✨ AI HUB SECTION ✨ -->
+    <section id="ai-hub" class="mb-20 scroll-mt-24">
+        <div class="bg-gradient-to-br from-[#1e1b4b] to-[#312e81] rounded-3xl p-8 shadow-2xl text-white relative overflow-hidden">
+            <div class="absolute -right-20 -top-20 w-64 h-64 bg-[#06b6d4] opacity-10 rounded-full blur-3xl"></div>
+            <div class="absolute -left-20 -bottom-20 w-64 h-64 bg-[#db2777] opacity-10 rounded-full blur-3xl"></div>
+            
+            <div class="relative z-10">
+                <div class="flex items-center gap-4 mb-6">
+                    <div class="p-3 bg-cyan-500 rounded-2xl ai-pulse">
+                        <span class="text-2xl">✨</span>
+                    </div>
+                    <div>
+                        <h2 class="text-3xl font-bold">Gemini AI Revision Hub</h2>
+                        <p class="text-cyan-200 text-sm">Ask anything about d & f Block or generate a quiz.</p>
+                    </div>
+                </div>
+
+                <div class="grid grid-cols-1 md:grid-cols-3 gap-6 mb-6">
+                    <div class="md:col-span-2">
+                        <div class="flex flex-col gap-3">
+                            <textarea id="ai-query" placeholder="Ask a conceptual doubt (e.g. 'Why is Mn2+ more stable than Fe2+?')..." class="w-full p-4 bg-white/10 border border-white/20 rounded-xl text-white placeholder-white/40 focus:outline-none focus:ring-2 focus:ring-cyan-400 min-h-[120px]"></textarea>
+                            <div class="flex gap-2">
+                                <button id="solve-btn" onclick="handleSolve()" class="flex-1 py-3 bg-cyan-500 hover:bg-cyan-600 rounded-xl font-bold transition-colors flex items-center justify-center gap-2">
+                                    <span id="btn-text">Solve Doubt ✨</span>
+                                    <div id="btn-loader" class="loading-spinner hidden"></div>
+                                </button>
+                                <button onclick="generateQuiz()" class="px-6 py-3 bg-magenta-500 hover:bg-[#db2777] rounded-xl font-bold transition-colors bg-[#db2777]">
+                                    Gen Quiz ✨
+                                </button>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="bg-black/20 rounded-2xl p-6 border border-white/10">
+                        <h4 class="font-bold text-cyan-400 mb-2 text-sm uppercase tracking-wider">Quick Prompts</h4>
+                        <div class="flex flex-col gap-2">
+                            <button onclick="quickPrompt('Cheat Sheet')" class="text-left text-xs bg-white/5 p-2 rounded hover:bg-white/10 transition">Ultimate Cheat Sheet ✨</button>
+                            <button onclick="quickPrompt('Lanthanoid Logic')" class="text-left text-xs bg-white/5 p-2 rounded hover:bg-white/10 transition">Lanthanoid Contraction Deep Dive ✨</button>
+                            <button onclick="quickPrompt('n-factor')" class="text-left text-xs bg-white/5 p-2 rounded hover:bg-white/10 transition">Master the 5-3-1 rule ✨</button>
+                        </div>
+                    </div>
+                </div>
+
+                <div id="ai-response-container" class="hidden bg-white/5 rounded-2xl p-6 border border-white/20 max-h-[400px] overflow-y-auto">
+                    <div class="flex justify-between items-center mb-4">
+                        <span class="text-xs font-bold text-cyan-400 uppercase tracking-widest">AI Tutor Analysis</span>
+                        <button onclick="clearAI()" class="text-white/40 hover:text-white text-xs underline">Clear Result</button>
+                    </div>
+                    <div id="ai-response-text" class="text-sm leading-relaxed text-slate-100 whitespace-pre-wrap"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="properties" class="mb-20 scroll-mt-24">
+        <h2 class="text-3xl font-bold text-[#1e1b4b] border-b-2 border-[#eab308] inline-block pb-2 mb-6">3. Oxidation States & Properties</h2>
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-6">
+            <div class="col-span-1 md:col-span-2 glass-card glass-card-blue p-6">
+                <h3 class="text-2xl font-bold text-[#2563eb] mb-4">Oxidation States</h3>
+                <div class="grid grid-cols-2 gap-4 mb-4">
+                    <div class="bg-slate-50 p-4 rounded-lg border border-slate-200">
+                        <div class="text-xs font-bold text-slate-400 uppercase">Min O.S.</div>
+                        <div class="text-lg font-bold text-[#1e1b4b]">+2 (mostly)</div>
+                    </div>
+                    <div class="bg-slate-50 p-4 rounded-lg border border-slate-200">
+                        <div class="text-xs font-bold text-slate-400 uppercase">Max O.S.</div>
+                        <div class="text-lg font-bold text-[#1e1b4b]">ns + (n-1)d</div>
+                    </div>
+                </div>
+                <button onclick="askGemini('Explain the standard electrode potentials E°(M2+/M) and E°(M3+/M2+) for the first series transition metals.')" class="w-full py-2 bg-blue-50 text-blue-700 rounded-lg text-xs font-bold hover:bg-blue-100 transition">Analyze Electrode Potentials ✨</button>
+            </div>
+
+            <div class="col-span-1 glass-card glass-card-cyan p-6">
+                <h3 class="text-xl font-bold text-[#06b6d4] mb-3">Color Logic</h3>
+                <div class="bg-cyan-50 border border-cyan-200 rounded p-3 text-center mb-2">
+                    <div class="font-bold text-cyan-900 mb-2">Colorless</div>
+                    <div class="grid grid-cols-2 gap-1 text-[10px] font-mono text-cyan-800">
+                        <div class="bg-white p-1 rounded">Sc³⁺ (d⁰)</div>
+                        <div class="bg-white p-1 rounded">Zn²⁺ (d¹⁰)</div>
+                    </div>
+                </div>
+                <p class="text-[10px] text-slate-500">d-d transition requires unpaired electrons.</p>
+            </div>
+
+            <div class="col-span-1 glass-card glass-card-yellow p-6">
+                <h3 class="text-xl font-bold text-[#eab308] mb-3">Magnetism</h3>
+                <div class="bg-[#1e1b4b] text-[#eab308] font-mono text-center py-2 px-1 rounded font-bold text-lg mb-2">
+                    μ = √[n(n+2)]
+                </div>
+                <p class="text-[10px] text-slate-500 text-center">n = unpaired electrons</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="compounds" class="mb-20 scroll-mt-24">
+        <h2 class="text-3xl font-bold text-[#1e1b4b] border-b-2 border-[#eab308] inline-block pb-2 mb-6">4. Important Compounds</h2>
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-8">
+            <div class="glass-card p-6 bg-orange-50 border-t-4 border-orange-500">
+                <h3 class="text-2xl font-bold text-orange-700 mb-4 text-center">K₂Cr₂O₇</h3>
+                <div class="bg-white p-4 rounded-lg border border-orange-200 text-xs shadow-sm">
+                    <p class="font-bold text-orange-800 mb-2">Synthesis:</p>
+                    <p>Chromite Ore → Na₂CrO₄ (Yellow) → Na₂Cr₂O₇ (Orange) → K₂Cr₂O₇</p>
+                    <button onclick="askGemini('Summarize the oxidizing reactions of K2Cr2O7 in acidic medium with relevant ionic equations.')" class="mt-3 w-full py-1 bg-orange-100 text-orange-700 rounded font-bold">Show Redox ✨</button>
+                </div>
+            </div>
+            <div class="glass-card p-6 bg-purple-50 border-t-4 border-purple-600">
+                <h3 class="text-2xl font-bold text-purple-800 mb-4 text-center">KMnO₄</h3>
+                <div class="bg-white p-4 rounded-lg border border-purple-200 text-xs shadow-sm">
+                    <p class="font-bold text-purple-800 mb-2">n-factor Rule:</p>
+                    <div class="flex justify-between font-mono bg-purple-50 p-2 rounded mb-2">
+                        <span>Acidic: 5</span>
+                        <span>Neutral: 3</span>
+                        <span>Basic: 1</span>
+                    </div>
+                    <button onclick="askGemini('Explain the disproportionation of manganate ion in acidic and neutral media.')" class="mt-1 w-full py-1 bg-purple-100 text-purple-700 rounded font-bold">Deep Dive ✨</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="fblock" class="mb-20 scroll-mt-24">
+        <h2 class="text-3xl font-bold text-[#1e1b4b] border-b-2 border-[#eab308] inline-block pb-2 mb-6">5. f-Block: Comparison</h2>
+        <div class="bg-white rounded-xl shadow-lg border border-slate-200 overflow-hidden mb-6">
+            <table class="w-full text-left border-collapse text-xs">
+                <thead>
+                    <tr class="bg-[#1e1b4b] text-white">
+                        <th class="p-3">Feature</th>
+                        <th class="p-3 bg-[#2563eb]">Lanthanoids (4f)</th>
+                        <th class="p-3 bg-[#db2777]">Actinoids (5f)</th>
+                    </tr>
+                </thead>
+                <tbody class="text-slate-700">
+                    <tr class="border-b"><td class="p-3 font-bold bg-slate-50">States</td><td class="p-3">+3 mainly</td><td class="p-3">+3 to +7 (variable)</td></tr>
+                    <tr class="border-b"><td class="p-3 font-bold bg-slate-50">Shielding</td><td class="p-3">Poor 4f</td><td class="p-3">Poorer 5f</td></tr>
+                    <tr><td class="p-3 font-bold bg-slate-50">Radioactivity</td><td class="p-3">None (except Pm)</td><td class="p-3">All radioactive</td></tr>
+                </tbody>
+            </table>
+        </div>
+        <button onclick="askGemini('Compare the Lanthanoid and Actinoid contractions and explain why the latter is more pronounced.')" class="w-full py-3 bg-indigo-900 text-white rounded-xl font-bold shadow-lg hover:bg-black transition-all">Explain Contraction Logic ✨</button>
+    </section>
+
+</div>
+
+<footer class="bg-[#1e1b4b] text-center py-8 text-slate-400">
+    <p class="font-serif italic text-lg mb-2">Designed for betuu ❤️</p>
+    <p class="text-sm">Interactive High-Yield Revision Module • AI Powered by Gemini</p>
+</footer>
+
+<script>
+ // --- GEMINI API INTEGRATION ---
+const apiKey = "AIzaSyA1-xIUDx1dgS2G1Y1VYfhkymcJGu98L4E"; 
+const model = "gemini-flash-latest"; // Standard stable ID
+
+// MUST define this or the function will crash!
+const systemPrompt = "You are a NEET Chemistry Mentor. Rule: Use NCERT strictly. Use markdown: **bold** for key terms. Be concise.";
+
+async function callGemini(userMessage) {
+    // The URL structure for v1beta
+    const url = `https://generativelanguage.googleapis.com/v1beta/models/${model}:generateContent?key=${apiKey}`;
+    
+    const payload = {
+        contents: [{
+            parts: [{
+                text: `${systemPrompt}\n\nQuestion: ${userMessage}`
+            }]
+        }]
+    };
+
+    try {
+        const response = await fetch(url, {
+            method: 'POST',
+            headers: { 'Content-Type': 'application/json' },
+            body: JSON.stringify(payload)
+        });
+
+        const data = await response.json();
+        
+        if (data.error) {
+            console.error("API Error:", data.error.message);
+            // If it still says not found, try "gemini-pro" as a fallback
+            return "⚠️ Error: " + data.error.message;
+        }
+
+        return data.candidates[0].content.parts[0].text;
+    } catch (error) {
+        return "❌ Connection failed. Check internet.";
+    }
+}
+
+    async function handleSolve() {
+        const query = document.getElementById('ai-query').value.trim();
+        if (!query) return;
+        
+        showAILoading(true);
+        const result = await callGemini(query);
+        showAIResponse(result);
+        showAILoading(false);
+    }
+
+    async function askGemini(topic) {
+        document.getElementById('ai-hub').scrollIntoView({ behavior: 'smooth' });
+        document.getElementById('ai-query').value = topic;
+        handleSolve();
+    }
+
+    async function generateQuiz() {
+        const prompt = "Generate 3 high-yield NEET MCQs on the d & f block. Include answers and short logic at the end.";
+        document.getElementById('ai-query').value = "Generating high-yield quiz...";
+        showAILoading(true);
+        const result = await callGemini(prompt);
+        showAIResponse(result);
+        showAILoading(false);
+    }
+
+    function quickPrompt(type) {
+        let p = "";
+        if(type === 'Cheat Sheet') p = "Provide a high-density cheat sheet of all d & f block exceptions for NEET.";
+        if(type === 'Lanthanoid Logic') p = "Explain Lanthanoid Contraction: Cause, Consequences (especially on Zr/Hf pair), and trend in basicity of hydroxides.";
+        if(type === 'n-factor') p = "Explain the n-factor rule (5-3-1) for KMnO4 and show the ionic reactions for each medium.";
+        document.getElementById('ai-query').value = p;
+        handleSolve();
+    }
+
+    function showAILoading(isLoading) {
+        const loader = document.getElementById('btn-loader');
+        const text = document.getElementById('btn-text');
+        const btn = document.getElementById('solve-btn');
+        if (isLoading) {
+            loader.classList.remove('hidden');
+            text.textContent = "Analyzing...";
+            btn.disabled = true;
+            document.getElementById('ai-response-container').classList.remove('hidden');
+            document.getElementById('ai-response-text').textContent = "Consulting NCERT Mentor... ✨";
+        } else {
+            loader.classList.add('hidden');
+            text.textContent = "Solve Doubt ✨";
+            btn.disabled = false;
+        }
+    }
+
+    function showAIResponse(text) {
+    const resText = document.getElementById('ai-response-text');
+    // Using simple regex to convert **bold** to <b> tags for a better look
+    const formattedText = text
+        .replace(/\*\*(.*?)\*\*/g, '<strong>$1</strong>')
+        .replace(/\n/g, '<br>');
+        
+    resText.innerHTML = formattedText; 
+}
+
+    function clearAI() {
+        document.getElementById('ai-response-container').classList.add('hidden');
+        document.getElementById('ai-query').value = "";
+    }
+
+    // --- CHART IMPLEMENTATION ---
+    const processLabels = (labels) => {
+        return labels.map(label => {
+            if (label.length > 16) {
+                const words = label.split(' ');
+                const lines = [];
+                let currentLine = words[0];
+                for (let i = 1; i < words.length; i++) {
+                    if ((currentLine + " " + words[i]).length <= 16) {
+                        currentLine += " " + words[i];
+                    } else {
+                        lines.push(currentLine);
+                        currentLine = words[i];
+                    }
+                }
+                lines.push(currentLine);
+                return lines;
+            }
+            return label;
+        });
+    };
+
+    const commonTooltipConfig = {
+        callbacks: {
+            title: function(tooltipItems) {
+                const item = tooltipItems[0];
+                let label = item.chart.data.labels[item.dataIndex];
+                return Array.isArray(label) ? label.join(' ') : label;
+            }
+        }
+    };
+
+    const elementsRaw = ["Sc (21)", "Ti (22)", "V (23)", "Cr (24)", "Mn (25)", "Fe (26)", "Co (27)", "Ni (28)", "Cu (29)", "Zn (30)"];
+    const labels = processLabels(elementsRaw);
+
+    const radiiCtx = document.getElementById('radiiChart').getContext('2d');
+    new Chart(radiiCtx, {
+        type: 'line',
+        data: {
+            labels: labels,
+            datasets: [{
+                label: 'Radius (pm)',
+                data: [164, 147, 135, 129, 137, 126, 125, 125, 128, 137],
+                borderColor: '#2563eb',
+                backgroundColor: 'rgba(37, 99, 235, 0.1)',
+                fill: true,
+                tension: 0.4,
+                pointRadius: 5
+            }]
+        },
+        options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: { tooltip: commonTooltipConfig, legend: { display: false } },
+            scales: { y: { min: 110 } }
+        }
+    });
+
+    const mpCtx = document.getElementById('mpChart').getContext('2d');
+    new Chart(mpCtx, {
+        type: 'bar',
+        data: {
+            labels: labels,
+            datasets: [{
+                label: 'MP (°C)',
+                data: [1541, 1668, 1910, 1907, 1246, 1538, 1495, 1455, 1084, 419],
+                backgroundColor: '#db2777'
+            }]
+        },
+        options: {
+            responsive: true,
+            maintainAspectRatio: false,
+            plugins: { tooltip: commonTooltipConfig, legend: { display: false } }
+        }
+    });
+</script>
+</body>
+</html>
